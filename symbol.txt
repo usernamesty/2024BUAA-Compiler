@@ -1,0 +1,4 @@
+1 func CharFunc
+2 c CharArray
+3 e Int
+3 c Int

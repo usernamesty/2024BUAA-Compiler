@@ -1,0 +1,18 @@
+declare i32 @getint()
+declare i32 @getchar()
+declare void @putint(i32)
+declare void @putch(i32)
+declare void @putstr(i8*)
+
+@a =  dso_local global [1 x i32] [i32 0]
+
+define dso_local i32 @main() {
+	br label %label1
+label1:
+	%t0 = alloca i32
+	store i32 6, i32* %t0
+	%t1 = alloca [ 1 x i32 ]
+	%t2 = getelementptr [1 x i32], [1 x i32]* %t1, i32 0, i32 0
+	store i32 2, i32* %t2
+	ret i32 0
+}
